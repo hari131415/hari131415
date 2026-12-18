@@ -15,7 +15,7 @@ Building reliable, scalable and production-ready AI systems.
 
 ## 👨‍💻 About Me
 
-I am a Machine Learning Engineer with **5+ years of experience** designing, deploying and running production machine learning, generative AI and agent-based systems across banking, healthcare and telecom.
+I am a Machine Learning Engineer with **6+ years of experience** designing, deploying and running production machine learning, generative AI and agent-based systems across banking, healthcare and telecom.
 
 - Building end-to-end ML pipelines with Python and SQL.
 - Developing cloud-native AI solutions using Google Cloud, AWS and Azure.
